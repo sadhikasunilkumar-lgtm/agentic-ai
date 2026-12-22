@@ -1,0 +1,11 @@
+# Only source, documentation and bundled artwork belong in version control.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/*.py
+!/*.css
+!/LuttapiTravel/
+!/LuttapiTravel/*.py
+!/flying-luttapi.png
+!/luttapi.png
